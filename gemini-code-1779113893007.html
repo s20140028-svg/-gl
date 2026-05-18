@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>源能行動 - 戰術攻略站 MVP</title>
+    <style>
+        /* 基礎全域設定 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ECE8E1; /* 類似 Valorant 的米白色背景 */
+            color: #0F1923; /* 深藍黑色文字 */
+        }
+
+        /* 導覽列 */
+        header {
+            background-color: #0F1923;
+            color: #FFFFFF;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #FF4655; /* 經典 Valorant 紅色 */
+        }
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #FF4655;
+        }
+
+        /* 主視覺區塊 */
+        .hero-section {
+            background-color: #FF4655;
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+        .hero-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* 內容區塊 */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            border-left: 5px solid #FF4655;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* 卡片網格佈局 */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: #FFFFFF;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #FF4655;
+        }
+        .card h3 {
+            color: #0F1923;
+            margin-top: 0;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background-color: #0F1923;
+            color: #FFFFFF;
+            text-decoration: none;
+            border-radius: 3px;
+        }
+        .btn:hover {
+            background-color: #FF4655;
+        }
+
+        /* 頁尾 */
+        footer {
+            background-color: #0F1923;
+            color: #888;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 頂部導覽列 -->
+    <header>
+        <h1>源能攻略</h1>
+        <nav>
+            <a href="#agents">特務圖鑑</a>
+            <a href="#maps">地圖解析</a>
+            <a href="#weapons">武器數據</a>
+            <a href="#settings">鍵位分享</a>
+        </nav>
+    </header>
+
+    <!-- 主視覺橫幅 -->
+    <div class="hero-section">
+        <h2>掌握源能，主宰戰場</h2>
+        <p>為《無畏契約：源能行動》玩家打造的最強戰術數據庫</p>
+    </div>
+
+    <!-- 主要內容區 -->
+    <div class="container">
+        
+        <!-- 特務分類區塊 -->
+        <h2 class="section-title" id="agents">熱門特務指南</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>捷風 (Jett)</h3>
+                <p>定位：決鬥者</p>
+                <p>利用高機動性突破敵方防線，推薦激進型玩家使用。</p>
+                <a href="#" class="btn">查看點位與技巧</a>
+            </div>
+            <div class="card">
+                <h3>蘇法 (Sova)</h3>
+                <p>定位：先鋒</p>
+                <p>收集情報的大師，需要大量練習偵察箭點位。</p>
+                <a href="#" class="btn">查看點位與技巧</a>
+            </div>
+            <div class="card">
+                <h3>歐門 (Omen)</h3>
+                <p>定位：控場者</p>
+                <p>運用暗影遮蔽視野，並具備全圖傳送的戰術能力。</p>
+                <a href="#" class="btn">查看點位與技巧</a>
+            </div>
+        </div>
+
+        <br><br>
+
+        <!-- 地圖分類區塊 -->
+        <h2 class="section-title" id="maps">地圖戰術與報點</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>義境空島 (Ascent)</h3>
+                <p>特徵：中路控制權至關重要，可開關的防爆門。</p>
+                <a href="#" class="btn">查看地圖報點</a>
+            </div>
+            <div class="card">
+                <h3>劫境之地 (Bind)</h3>
+                <p>特徵：沒有中路，依賴雙向傳送門進行快速轉點。</p>
+                <a href="#" class="btn">查看地圖報點</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>&copy; 2026 源能攻略站 MVP. 本網站為玩家社群製作，非官方網站。</p>
+    </footer>
+
+</body>
+</html>
